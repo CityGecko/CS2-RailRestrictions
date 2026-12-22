@@ -10,6 +10,7 @@
 	<LongDescription>
 Set train tracks to Passenger only or Cargo only. One click restricts the whole stretch up to the next junction, and trains of the other kind find another way. Keep passenger and cargo trains apart, give the cargo terminal its own access, or reserve a fast line for passenger trains.
 
+​
 
 **How it works**
 *   Open the window with the button at the top left (or in the game's Universal Mods menu, see Options) or with Shift+T, and switch the track tool on.
@@ -19,11 +20,13 @@ Set train tracks to Passenger only or Cargo only. One click restricts the whole 
 *   Rebuilt, split or upgraded track keeps its setting.
 *   Trams and subways are not affected.
 
+​
 
 **Problems at a glance**
 
 Every few seconds the mod checks the train network and lists what the restrictions break: a train line without a way, a line without a depot, an outside connection a kind of train can no longer use, a detour over the map edge. Red icons on the map mark warnings, blue icons infos. "Jump to" moves the camera to the restricted stretch that causes it. Problems that exist without restrictions are not blamed on them.
 
+​
 
 **Options**
 *   Tool button position: top left (default) or in the game's Universal Mods menu at the bottom right. While the mod is active, the game always shows its Universal Mods button, even if the Rail Restrictions button is at the top left.
@@ -32,6 +35,7 @@ Every few seconds the mod checks the train network and lists what the restrictio
 *   Reset all: opens every track to all trains again.
 *   A short help in the tab How it works.
 
+​
 
 **FAQ**
 *   Do I lose my city without the mod? No. The restrictions are saved with the city. A city loads without the mod, and all tracks are open again. If you save it without the mod, the restrictions are gone.
@@ -40,9 +44,11 @@ Every few seconds the mod checks the train network and lists what the restrictio
 *   Does it work with other mods? It uses no Harmony and only changes which track a train may use. Mods that change train pathfinding themselves may not respect the restrictions.
 *   Languages: all languages of the game. Most translations were made with the help of AI, corrections are welcome.
 
+​
 
 Written from scratch for Cities: Skylines II. Same idea as the vehicle restrictions of TM:PE for the first game, for trains only. Many thanks to LinuxFan, krzychu124, kianzarrin and aubergine18 for building and maintaining TM:PE over the years. Source code and bug reports: [https://github.com/CityGecko/CS2-RailRestrictions](https://github.com/CityGecko/CS2-RailRestrictions)
 
+​
 
 AI Disclaimer: With release of Rail Restrictions 1.0.0, parts of this mod have been co-authored by Anthropic Claude. All commits are reviewed, confirmed and tested by myself on my own machine/in my local environment. The preview image was created with Microsoft Copilot and adjusted with the help of Anthropic Claude.
 	</LongDescription>
