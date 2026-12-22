@@ -12,7 +12,7 @@ Cities: Skylines II; no code of other mods is used.
 
 Many thanks to LinuxFan, krzychu124, kianzarrin and aubergine18 for building and maintaining TM:PE over the years.
 
-Download: [Paradox Mods](https://mods.paradoxplaza.com/mods/173486/Windows)
+Download: [Paradox Mods](https://mods.paradoxplaza.com/mods/173486/Windows) · Support: [Paradox Forum](https://forum.paradoxplaza.com/forum/threads/rail-restrictions-support.1956398/)
 
 ## How it works
 1. Open the window with the button at the top left (or in the game's *Universal Mods* menu, see Options) or with **Shift+T** (the shortcut also switches the track tool on).

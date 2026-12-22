@@ -57,6 +57,8 @@ AI Disclaimer: With release of Rail Restrictions 1.0.0, parts of this mod have b
 	<Screenshot Value="../Artwork/Screenshots/02-options.jpg" />
 	<!--Tag, can be set multiple times-->
 	<Tag Value="Code Mod" />
+	<!--Link to the forum post where the mod can be discussed-->
+	<ForumLink Value="https://forum.paradoxplaza.com/forum/threads/rail-restrictions-support.1956398/" />
 	<!--Version of the mod-->
 	<ModVersion Value="1.0.0" />
 	<!--Recommended version of the base game to use the mod-->
