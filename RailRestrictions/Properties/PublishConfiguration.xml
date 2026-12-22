@@ -39,11 +39,13 @@ Every few seconds the mod checks the train network and lists what the restrictio
 *   Does it work with other mods? It uses no Harmony and only changes which track a train may use. Mods that change train pathfinding themselves may not respect the restrictions.
 *   Languages: all languages of the game. Most translations were made with the help of AI, corrections are welcome.
 
+## Thanks
+
+Written from scratch for Cities: Skylines II. Same idea as the vehicle restrictions of TM:PE for the first game, for trains only. Many thanks to LinuxFan, krzychu124, kianzarrin and aubergine18 for building and maintaining TM:PE over the years.
+
 ​
 
-Written from scratch for Cities: Skylines II. Same idea as the vehicle restrictions of TM:PE for the first game, for trains only. Many thanks to LinuxFan, krzychu124, kianzarrin and aubergine18 for building and maintaining TM:PE over the years. Source code and bug reports: [https://github.com/CityGecko/CS2-RailRestrictions](https://github.com/CityGecko/CS2-RailRestrictions)
-
-​
+Source code and bug reports: [GitHub](https://github.com/CityGecko/CS2-RailRestrictions), GNU General Public License v3 or later.
 
 AI Disclaimer: With release of Rail Restrictions 1.0.0, parts of this mod have been co-authored by Anthropic Claude. All commits are reviewed, confirmed and tested by myself on my own machine/in my local environment. The preview image was created with Microsoft Copilot and adjusted with the help of Anthropic Claude.
 	</LongDescription>
