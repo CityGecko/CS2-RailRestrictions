@@ -2,7 +2,7 @@
 
 Parts of this mod were developed with the help of AI (Claude by Anthropic).
 
-## 1.0.0 – first release (not published yet)
+## 1.0.0 – first release (22.12.2026)
 
 First public release. Train tracks can be set to Passenger only, Cargo only or Both, from junction to junction, with a track tool and a window that lists what the restrictions break. Restrictions are saved with the city. Changes since the proof of concept 0.3.0:
 
