@@ -10,6 +10,8 @@ give the cargo terminal its own access, or reserve a fast line for passenger tra
 Same idea as the vehicle restrictions of TM:PE for Cities: Skylines, for trains only. Written from scratch for
 Cities: Skylines II; no code of other mods is used.
 
+Many thanks to LinuxFan, krzychu124, kianzarrin and aubergine18 for building and maintaining TM:PE over the years.
+
 Download: [Paradox Mods](https://mods.paradoxplaza.com/mods/173486/Windows)
 
 ## How it works
