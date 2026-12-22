@@ -10,6 +10,8 @@ give the cargo terminal its own access, or reserve a fast line for passenger tra
 Same idea as the vehicle restrictions of TM:PE for Cities: Skylines, for trains only. Written from scratch for
 Cities: Skylines II; no code of other mods is used.
 
+Download: [Paradox Mods](https://mods.paradoxplaza.com/mods/173486/Windows)
+
 ## How it works
 1. Open the window with the button at the top left (or in the game's *Universal Mods* menu, see Options) or with **Shift+T** (the shortcut also switches the track tool on).
 2. Click a track. Each click switches the whole stretch: Both → Passenger only → Cargo only.
