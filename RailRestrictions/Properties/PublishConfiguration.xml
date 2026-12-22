@@ -19,6 +19,7 @@ How it works
 - Trams and subways are not affected.
 
 Problems at a glance
+
 Every few seconds the mod checks the train network and lists what the restrictions break: a train line without a way, a line without a depot, an outside connection a kind of train can no longer use, a detour over the map edge. Red icons on the map mark warnings, blue icons infos. "Jump to" moves the camera to the restricted stretch that causes it. Problems that exist without restrictions are not blamed on them.
 
 Options
@@ -43,20 +44,15 @@ AI Disclaimer: With release of Rail Restrictions 1.0.0, parts of this mod have b
 	<!--Thumbnail-->
 	<Thumbnail Value="Properties/Thumbnail.png" />
 	<!--Screenshot, can be set multiple times-->
+	<Screenshot Value="../Artwork/Screenshots/00-preview.jpg" />
 	<Screenshot Value="../Artwork/Screenshots/01-track-markings.jpg" />
 	<Screenshot Value="../Artwork/Screenshots/02-options.jpg" />
 	<!--Tag, can be set multiple times-->
-	<Tag Value="" />
-	<!--Link to the forum post where the mod can be discussed-->
-	<ForumLink Value="" />
+	<Tag Value="Code Mod" />
 	<!--Version of the mod-->
 	<ModVersion Value="1.0.0" />
 	<!--Recommended version of the base game to use the mod-->
 	<GameVersion Value="1.7.*" />
-	<!--Dependency for the mod, can be set multiple times-->
-	<Dependency Id="" />
-	<!--Required DLC, can be set multiple times. Supported values are "Landmark Buildings", "San Fransisco Set", "Beach Properties", "Urban Promenades", "Modern Architecture"-->
-	<RequiredDLC Value="" />
 	<!--Change log for new version. Single line or multi line. Supports minimal markdown subset-->
 	<ChangeLog>
 1.0.0 - first release
