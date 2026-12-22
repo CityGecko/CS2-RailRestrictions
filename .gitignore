@@ -1,0 +1,12 @@
+bin/
+obj/
+.vs/
+.vscode/
+*.user
+Library/
+node_modules/
+
+# Internal notes, kept locally only
+docs/HANDOVER_CS2_Rail_Restrictions.md
+docs/NOTE_Step1_Pathfinding.md
+docs/RailRestrictions-Texte-EN-DE.xlsx

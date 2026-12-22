@@ -1,0 +1,14 @@
+# Crowdin configuration for Rail Restrictions (Cities: Skylines II).
+# Can share the Crowdin project of No Big Truck evo: same file format, own source file.
+# Source: English texts in RailRestrictions/Translations/en-EN.csv ("KEY","text","context" per line).
+# Translations: one file per language, same format, named by the Crowdin locale code (de-DE.csv, zh-CN.csv, ...).
+# The mod maps them to the game's languages at runtime (zh-CN -> zh-HANS, zh-TW -> zh-HANT, pt-PT -> pt-BR ...).
+# Placeholders {0}, {1} ... must stay in the translation.
+files:
+  - source: /RailRestrictions/Translations/en-EN.csv
+    translation: /RailRestrictions/Translations/%locale%.csv
+    dest: /CS2 - Rail Restrictions/en-EN.csv
+    scheme: "identifier,source_or_translation,context"
+    first_line_contains_header: false
+    skip_untranslated_strings: true
+    update_option: update_as_unapproved
